@@ -465,13 +465,12 @@ Verify using The RT GUI. Access RT GUI with ```http://100.123.35.1:9081``` in a 
 
 ## webhook notifications to SaltStack 
 
-To verify the salt master receives webhook notifications from healthbot, run this command
+To verify if SaltStack receives webhook notifications from Healthbot, run this command
 ```
 # tcpdump -i eth0 port 5001 -vv
 ```
 
-to watch the 0MQ event bus, run this command
+To watch the 0MQ event bus, run this command
 ```
 # salt-run state.event pretty=True
 ```
-
