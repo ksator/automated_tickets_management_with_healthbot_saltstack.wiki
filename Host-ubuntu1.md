@@ -1,6 +1,8 @@
 Here are the instructions about the ubuntu host ```ubuntu1```
 
-# Install Docker on the ubuntu host ```ubuntu1```
+# Docker 
+
+Install Docker on the ubuntu host ```ubuntu1```
 
 Check if Docker is already installed on the ubuntu host ```ubuntu1```
 ```
