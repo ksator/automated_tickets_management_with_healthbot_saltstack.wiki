@@ -318,6 +318,10 @@ There is a ```top``` file.
 ### Pillars configuration
 
 Refer to the [master configuration file](master) to know the location for pillars.  
+create the directory ```/srv/pillar```
+```
+# mkdir /srv/pillar
+```
 copy [these files](pillars) to the directory ```/srv/pillar``` 
 
 
@@ -405,13 +409,16 @@ On the master:
 ## SaltStack file server
 
 Salt runs a file server to deliver files to minions and proxies.  
-The [master configuration file](master) indicates the location for the file servers.  
 The file server has SaltStack state files.  
+The [master configuration file](master) indicates the location for the file servers.  
 
 ### SaltStack state files
 
 Salt establishes a client-server model to bring infrastructure components in line with a given policy (salt state modules, in salt state sls files).  
-
+create the directory ```/srv/salt```
+```
+# mkdir /srv/salt
+```
 copy these [states files](states) in the directory ```/srv/salt```
 
 ## SaltStack reactor
@@ -441,7 +448,7 @@ and copy [these sls reactor files](reactors) to the directory ```/srv/reactor/``
 
 The runner directory is indicated in the [master configuration file](master)  
 
-On the master, create the directory ```/srv/runners/```
+create the directory ```/srv/runners/```
 ```
 # mkdir /srv/runners
 ```
