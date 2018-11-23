@@ -168,3 +168,82 @@ True
 ```
 
 ## Using RT GUI, verify the ticket details you created previously with Python interactive session
+
+# SaltStack
+
+## install SaltStack master on ubuntu host ```ubuntu1```.
+
+Check if SaltStack master is already installed on the ubuntu host ```ubuntu1```
+
+```
+$ sudo -s
+```
+```
+# wget -O - https://repo.saltstack.com/apt/ubuntu/16.04/amd64/archive/2018.3.2/SALTSTACK-GPG-KEY.pub | sudo apt-key add -
+```
+Add ```deb http://repo.saltstack.com/apt/ubuntu/16.04/amd64/archive/2018.3.2 xenial main``` in the file ```/etc/apt/sources.list.d/saltstack.list```
+```
+# touch /etc/apt/sources.list.d/saltstack.list
+```
+```
+# nano /etc/apt/sources.list.d/saltstack.list
+```
+```
+# more /etc/apt/sources.list.d/saltstack.list
+deb http://repo.saltstack.com/apt/ubuntu/16.04/amd64/archive/2018.3.2 xenial main
+```
+```
+# sudo apt-get update
+```
+```
+# sudo apt-get install salt-master
+```
+Verify you installed properly SaltStack master on the ubuntu host ```master1```
+```
+# salt --version
+salt 2018.3.2 (Oxygen)
+```
+```
+# salt-master --version
+salt-master 2018.3.2 (Oxygen)
+```
+Show program's dependencies and version number
+
+```
+# salt --versions-report
+```
+
+## Configure SaltStack master
+
+on the ubuntu host ```ubuntu1```, copy this [SaltStack master configuration file](master) in the file ```/etc/salt/master```
+
+
+## Restart the salt-master service
+
+Use this command to restart the salt-master service
+```
+# service salt-master restart
+```
+
+## Verify the salt-master status
+
+To see the Salt processes: 
+```
+# ps -ef | grep salt
+```
+To check the status, you can run these commands: 
+```
+# systemctl status salt-master.service
+```
+```
+# service salt-master status
+```
+
+## SaltStack master log
+
+```
+# more /var/log/salt/master 
+```
+```
+# tail -f /var/log/salt/master
+```
