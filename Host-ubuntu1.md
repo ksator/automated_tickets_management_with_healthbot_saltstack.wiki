@@ -419,3 +419,70 @@ On the master:
 ```
 # salt 'vMX*' junos.cli "show version"
 ```
+
+## SaltStack files server
+
+Salt runs a file server to deliver files to minions and proxies.  
+The [master configuration file](master) indicates the location for the file servers.  
+The file server has SaltStack state files.  
+
+### SaltStack state files
+
+Salt establishes a client-server model to bring infrastructure components in line with a given policy (salt state modules, in salt state sls files. kind of Ansible playbooks).  
+
+copy these [states files](states) in the directory /srv/salt
+
+## Reactor
+
+### map some events to reactor sls files
+
+To map some events to reactor sls files, on the master, copy the [reactor configuration file](reactor.conf) to ```/etc/salt/master.d/reactor.conf```  
+
+Restart the salt master service:
+```
+# service salt-master restart
+```
+Verify the reactor operationnal state: 
+```
+# salt-run reactor.list
+```
+### add your reactor sls files to the master
+create a ```/srv/reactor/``` directory    
+```
+# mkdir /srv/reactor/
+```
+and copy [these sls reactor files](reactors) to the directory ```/srv/reactor/```
+
+## Runners
+
+### configure the runners
+
+The runner directory is indicated in the [master configuration file](master)  
+
+On the master, create the directory ```/srv/runners/```
+```
+# mkdir /srv/runners
+```
+and add [the files](runners) to the directory ```/srv/runners/```
+
+### Test your runners 
+```
+# salt-run request_tracker.create_ticket subject='test subject' text='test text'
+```
+Verify using The RT GUI. Access RT GUI with ```http://100.123.35.1:9081``` in a browser. The default ```root``` user password is ```password```  
+```
+# salt-run request_tracker.change_ticket_status_to_resolved ticket_id=2
+```
+
+## Verify the salt master receives syslog messages from Junos devices
+
+```
+# tcpdump -i eth0 port 5001 -vv
+```
+
+## Event bus
+to watch the 0MQ event bus, run this command on the master 
+```
+# salt-run state.event pretty=True
+```
+
