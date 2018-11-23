@@ -7,7 +7,7 @@ We will:
 - Install SaltStack (master) 
 - Configure SaltStack
 
-```ubuntu1``` details: 
+# ```ubuntu1``` host details
 ``` 
 $ lsb_release -a
 ```
