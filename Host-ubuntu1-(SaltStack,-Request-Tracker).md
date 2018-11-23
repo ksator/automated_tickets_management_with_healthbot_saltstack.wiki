@@ -402,7 +402,7 @@ On the master:
 # salt 'vMX*' junos.cli "show version"
 ```
 
-## SaltStack files server
+## SaltStack file server
 
 Salt runs a file server to deliver files to minions and proxies.  
 The [master configuration file](master) indicates the location for the file servers.  
@@ -410,11 +410,11 @@ The file server has SaltStack state files.
 
 ### SaltStack state files
 
-Salt establishes a client-server model to bring infrastructure components in line with a given policy (salt state modules, in salt state sls files. kind of Ansible playbooks).  
+Salt establishes a client-server model to bring infrastructure components in line with a given policy (salt state modules, in salt state sls files).  
 
-copy these [states files](states) in the directory /srv/salt
+copy these [states files](states) in the directory ```/srv/salt```
 
-## Reactor
+## SaltStack reactor
 
 ### map some events to reactor sls files
 
@@ -424,7 +424,7 @@ Restart the salt master service:
 ```
 # service salt-master restart
 ```
-Verify the reactor operationnal state: 
+Verify the reactor operational state: 
 ```
 # salt-run reactor.list
 ```
@@ -435,7 +435,7 @@ create a ```/srv/reactor/``` directory
 ```
 and copy [these sls reactor files](reactors) to the directory ```/srv/reactor/```
 
-## Runners
+## SaltStack Runners
 
 ### configure the runners
 
@@ -456,13 +456,13 @@ Verify using The RT GUI. Access RT GUI with ```http://100.123.35.1:9081``` in a 
 # salt-run request_tracker.change_ticket_status_to_resolved ticket_id=2
 ```
 
-## Verify the salt master receives syslog messages from Junos devices
+## SaltStack verification 
 
+To verify the salt master receives webhook notifications from Junos devices
 ```
 # tcpdump -i eth0 port 5001 -vv
 ```
 
-## Event bus
 to watch the 0MQ event bus, run this command on the master 
 ```
 # salt-run state.event pretty=True
