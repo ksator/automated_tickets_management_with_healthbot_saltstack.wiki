@@ -112,7 +112,7 @@ CONTAINER ID        IMAGE                        COMMAND                  CREATE
 Access RT GUI with ```http://100.123.35.1:9081``` in a browser.  
 The default ```root``` user password is ```password```
 
-### Install the ```rt``` python library on the ubuntu host ```master1```
+## Install the ```rt``` python library on the ubuntu host ```master1```
 
 There are python libraries that provide an easy programming interface for dealing with RT:  
 - [rtapi](https://github.com/Rickerd0613/rtapi) 
