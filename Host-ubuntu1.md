@@ -4,7 +4,7 @@ We will:
 - install Docker
 - Pull a Request Tracker Docker image, and instantiate a Request Tracker Docker container 
 - Install a python library that provides an easy programming interface for dealing with Request Tracker
-- Install SaltStack (master) 
+- Install SaltStack (master, minion, proxy) 
 - Configure SaltStack
 
 # ```ubuntu1``` host details
@@ -50,7 +50,7 @@ $ sudo groupadd docker
 $ sudo usermod -aG docker $USER
 ```
 
-Exit the ssh session to ```ubuntu1``` and open an new ssh session to ```ubuntu1``` and run these commands to verify you installed Docker properly:  
+Exit the ssh session and open an new ssh session and run these commands to verify you installed Docker properly:  
 ```
 $ docker run hello-world
 
@@ -119,14 +119,14 @@ CONTAINER ID        IMAGE                        COMMAND                  CREATE
 Access RT GUI with ```http://100.123.35.1:9081``` in a browser.  
 The default ```root``` user password is ```password```
 
-## Install the ```rt``` python library on the ubuntu host ```ubuntu1```
+## Install the ```rt``` python library 
 
 There are python libraries that provide an easy programming interface for dealing with RT:  
 - [rtapi](https://github.com/Rickerd0613/rtapi) 
 - [python-rtkit](https://github.com/z4r/python-rtkit)
 - [rt](https://github.com/CZ-NIC/python-rt) 
 
-Install the ```rt``` library on the ubuntu host ```ubuntu1```
+Install the ```rt``` library 
 
 ```
 $ sudo -s
@@ -142,8 +142,8 @@ Verify
 # pip list
 ```
 
-## Verify you can use ```rt``` Python library on the ubuntu host ```ubuntu1```
-Python interactive session on the ubuntu host ```ubuntu1```: 
+## Verify you can use ```rt``` Python library
+Python interactive session : 
 ```
 # python
 Python 2.7.12 (default, Dec  4 2017, 14:50:18)
@@ -172,15 +172,13 @@ True
 >>> exit()
 ```
 
-## Using RT GUI, verify the ticket details you created previously with Python interactive session
+Use RT GUI to verify the ticket details you created previously with Python interactive session
 
 # SaltStack
 
 ## SaltStack master 
 
 ### install SaltStack master
-
-Check if SaltStack master is already installed on the ubuntu host ```ubuntu1```
 
 ```
 $ sudo -s
@@ -205,7 +203,7 @@ deb http://repo.saltstack.com/apt/ubuntu/16.04/amd64/archive/2018.3.2 xenial mai
 ```
 # sudo apt-get install salt-master
 ```
-Verify you installed properly SaltStack master on the ubuntu host ```ubuntu1```
+Verify you installed properly SaltStack master
 ```
 # salt --version
 salt 2018.3.2 (Oxygen)
@@ -222,7 +220,7 @@ Show program's dependencies and version number
 
 ### Configure SaltStack master
 
-on the ubuntu host ```ubuntu1```, copy this [SaltStack master configuration file](master) in the file ```/etc/salt/master```
+copy this [SaltStack master configuration file](master) in the file ```/etc/salt/master```
 
 
 ### Restart the salt-master service
