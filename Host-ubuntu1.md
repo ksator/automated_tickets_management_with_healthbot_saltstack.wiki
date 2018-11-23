@@ -1,5 +1,11 @@
 Here are the instructions about the ubuntu host ```ubuntu1```
 
+We will: 
+- install Docker
+- Pull a Request Tracker Docker image and configure Request Tracker
+- Install SaltStack and configure SaltStack
+ 
+
 # Docker 
 
 Install Docker on the ubuntu host ```ubuntu1```
