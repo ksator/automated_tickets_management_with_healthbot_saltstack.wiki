@@ -10,7 +10,6 @@ $ lsb_release -a
 # install Healthbot
 
 Download and install Healthbot.  
-These instructions are not covered.   
 
 # configure Healthbot with Python
 
@@ -24,9 +23,8 @@ $ pip install pyyaml
 
 ## configure Healthbot 
 
-Run this command to configure healthbot.  
 
-This will configure Healthbot with:
+[This python script](https://github.com/ksator/automated_tickets_management_with_healthbot_saltstack/blob/master/configure_healthbot.py) will configure Healthbot with:
 - Topics and rules using Openconfig to collect data from Junos
 - A playbook 
 - Webhook notifications to SaltStack (host ```ubuntu1```)   
@@ -36,6 +34,7 @@ This will configure Healthbot with:
     - The webhook notifications to SaltStack
     - An instance of the playbook 
 
+Run this command to configure healthbot: 
 ```
 $ python ./configure_healthbot.py
 ```
