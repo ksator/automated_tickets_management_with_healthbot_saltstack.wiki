@@ -1,9 +1,9 @@
 ## Building blocks 
-- Some Junos devices 
+- Junos devices 
 - One Ubuntu VM (16.04) with healthbot (1.0)
 - One Ubuntu VM (16.04) with SaltStack and Request Tracker
 
-## IP addresses 
+## Management IP addresses 
 Here are the management ip addresses I am using in my scripts.  
 Update the scripts to use the management ip addresses of your lab.  
 You can use less Junos devices if you want (you need at least 2 devices to test protocols).    
@@ -44,6 +44,6 @@ lab@dc-vmx-3> show configuration system services extension-service | display set
 lab@dc-vmx-3> show configuration system services netconf | display set
 ```
 
-## other components
+## Other components
 
-Read the wiki to get instruction to install and configure the other components (docker, SaltStack, python libraries, healthbot ...) 
+Read the wiki to get instruction to install and configure the other components (Docker, SaltStack, python libraries, healthbot ...) 
