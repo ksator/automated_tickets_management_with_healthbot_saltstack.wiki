@@ -171,9 +171,6 @@ Use RT GUI to verify the ticket details you created previously with Python inter
 ### install SaltStack master
 
 ```
-$ sudo -s
-```
-```
 # wget -O - https://repo.saltstack.com/apt/ubuntu/16.04/amd64/archive/2018.3.2/SALTSTACK-GPG-KEY.pub | sudo apt-key add -
 ```
 Add ```deb http://repo.saltstack.com/apt/ubuntu/16.04/amd64/archive/2018.3.2 xenial main``` in the file ```/etc/apt/sources.list.d/saltstack.list```
@@ -246,9 +243,7 @@ To check the status, you can run these commands:
 ## SaltStack minion  
 
 ### Install SaltStack minion 
-```
-$ sudo -s
-```
+
 ```
 # sudo apt-get install salt-minion
 ```
@@ -327,9 +322,7 @@ copy [these files](pillars) to the directory ```/srv/pillar```
 
 
 ### Pillars configuration verification
-```
-$ sudo -s
-```
+
 ```
 # salt-run pillar.show_pillar vMX1
 ```
@@ -342,7 +335,6 @@ $ sudo -s
 ### Install requirements for SaltStack Junos proxy
 
 ```
-$ sudo -s
 # apt-get install python-pip
 # pip list
 # apt-get --auto-remove --yes remove python-openssl
