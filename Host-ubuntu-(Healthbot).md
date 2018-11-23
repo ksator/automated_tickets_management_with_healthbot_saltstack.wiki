@@ -1,8 +1,14 @@
+On the host ```ubuntu``` we will install and configure Healthbot. 
+
 Here are the instructions about the host ```ubuntu``` 
 
-# install healthbot
+# host details
+```
+$ lsb_release -a
+```
 
-Download and install Healthbot on the host ```ubuntu```.  
-Instructions are not covered.   
+# install Healthbot
 
-# configure healthbot 
+Download and install Healthbot. These instructions are not covered.   
+
+# configure Healthbot 
