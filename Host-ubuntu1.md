@@ -2,7 +2,8 @@ Here are the instructions about the ubuntu host ```ubuntu1```
 
 We will: 
 - install Docker
-- Pull a Request Tracker Docker image, and instantiate a Request Tracker Docker container 
+- Pull a Request Tracker Docker image
+- Instantiate a Request Tracker Docker container 
 - Install a python library that provides an easy programming interface for dealing with Request Tracker
 - Install SaltStack (master, minion, proxy) 
 - Configure SaltStack
@@ -330,11 +331,6 @@ We changed the [master configuration file](master) to auto accept the keys.
 So the keys are automatically accepted: 
 ```
 # salt-key -L
-Accepted Keys:
-minion1
-Denied Keys:
-Unaccepted Keys:
-Rejected Keys:
 ```
 
 ### Verify master <-> minion communication 
@@ -343,4 +339,116 @@ Rejected Keys:
 ```
 ```
 # salt "minion1" cmd.run "pwd"
+```
+
+## Pillars
+
+Pillars are variables.    
+They are defined in sls files, with a yaml data structure.  
+There is a ```top``` file. ```top.sls``` file map minions and proxies to sls (pillars) files.  
+
+### Pillars configuration
+
+Refer to the [master configuration file](master) to know the location for pillars.  
+copy [these files](pillars) to the directory ```/srv/pillar``` 
+
+
+### Pillars configuration verification
+```
+$ sudo -s
+```
+```
+# salt-run pillar.show_pillar vMX1
+```
+```
+# salt-run pillar.show_pillar
+```
+
+## Proxies
+
+### Install requirements for SaltStack Junos proxy
+
+```
+$ sudo -s
+# apt-get install python-pip
+# pip list
+# apt-get --auto-remove --yes remove python-openssl
+# pip install pyOpenSSL junos-eznc jxmlease jsnapy
+# pip list
+```
+
+### Verify you can use junos-eznc
+```
+# python
+Python 2.7.12 (default, Dec  4 2017, 14:50:18)
+[GCC 5.4.0 20160609] on linux2
+Type "help", "copyright", "credits" or "license" for more information.
+>>> from jnpr.junos import Device
+>>> dev=Device(host='100.123.1.1', user="jcluser", password="Juniper!1")
+>>> dev.open()
+Device(100.123.1.1)
+>>> dev.facts['version']
+'17.4R1-S2.2'
+>>> dev.close()
+>>> exit()
+```
+### Configure the SaltStack proxy 
+
+copy the [proxy configuration file](proxy) in the file ```/etc/salt/proxy```  
+
+### Start SaltStack proxies 
+
+You need one salt proxy process per device.
+to start the proxy as a daemon for each device, run these commands:
+```
+# sudo salt-proxy -d --proxyid=vMX1
+# sudo salt-proxy -d --proxyid=vMX2
+# sudo salt-proxy -d --proxyid=vMX3
+# sudo salt-proxy -d --proxyid=vMX4
+# sudo salt-proxy -d --proxyid=vMX5
+# sudo salt-proxy -d --proxyid=vMX6
+# sudo salt-proxy -d --proxyid=vMX7
+```
+you can run this command to start it with a debug log level: 
+```
+# sudo salt-proxy -l debug --proxyid=vMX1
+```
+To see the SaltStack processes, run this command: 
+```
+# ps -ef | grep salt
+```
+
+### Verify the keys on the master  
+
+By default, you need to accept the minions/proxies public keys on the master.   
+
+On the master:  
+
+To list all public keys:
+```
+# salt-key -L
+```
+To accept a specified public key:
+```
+# salt-key -a vMX1 -y
+```
+Or, to accept all pending keys:
+```
+# salt-key -A -y
+```
+We changed the [master configuration file](master) to auto accept the keys.  
+So the keys are automatically accepted: 
+```
+# salt-key -L
+```
+
+### Verify master <-> proxies communication
+
+On the master: 
+
+```
+# salt 'vMX*' test.ping
+```
+```
+# salt 'vMX*' junos.cli "show version"
 ```
