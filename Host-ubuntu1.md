@@ -261,26 +261,9 @@ To check the status, you can run these commands:
 $ sudo -s
 ```
 ```
-# wget -O - https://repo.saltstack.com/apt/ubuntu/16.04/amd64/archive/2018.3.2/SALTSTACK-GPG-KEY.pub | sudo apt-key add -
+# sudo apt-get install salt-minion
 ```
-Add ```deb http://repo.saltstack.com/apt/ubuntu/16.04/amd64/archive/2018.3.2 xenial main``` in the file ```/etc/apt/sources.list.d/saltstack.list```
-```
-# touch /etc/apt/sources.list.d/saltstack.list
-```
-```
-# nano /etc/apt/sources.list.d/saltstack.list
-```
-```
-# more /etc/apt/sources.list.d/saltstack.list
-deb http://repo.saltstack.com/apt/ubuntu/16.04/amd64/archive/2018.3.2 xenial main
-```
-```
-# sudo apt-get update
-```
-```
-$ sudo apt-get install salt-minion
-```
-And verify if salt-minion was installed properly installation 
+Verify if salt-minion was installed properly installation 
 ```
 # salt-minion --version
 salt-minion 2018.3.2 (Oxygen)
@@ -311,7 +294,7 @@ To check the status:
 # service salt-minion status
 ```
 
-### Verify the keys on the master 
+### Verify the keys
 
 By default, you need to accept the minions/proxies public keys on the master.   
 
@@ -418,24 +401,9 @@ To see the SaltStack processes, run this command:
 # ps -ef | grep salt
 ```
 
-### Verify the keys on the master  
+### Verify the keys 
 
 By default, you need to accept the minions/proxies public keys on the master.   
-
-On the master:  
-
-To list all public keys:
-```
-# salt-key -L
-```
-To accept a specified public key:
-```
-# salt-key -a vMX1 -y
-```
-Or, to accept all pending keys:
-```
-# salt-key -A -y
-```
 We changed the [master configuration file](master) to auto accept the keys.  
 So the keys are automatically accepted: 
 ```
