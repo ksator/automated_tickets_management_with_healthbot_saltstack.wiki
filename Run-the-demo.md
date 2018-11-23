@@ -7,5 +7,6 @@ Run this command on the host ```ubuntu1``` to watch the 0MQ event bus:
 ```
 # salt-run state.event pretty=True
 ```
+
 Verify the ticket details on the RT GUI
 
