@@ -2,10 +2,15 @@ Here are the instructions about the ubuntu host ```ubuntu1```
 
 We will: 
 - install Docker
-- Pull a Request Tracker Docker image and configure Request Tracker
-- Install SaltStack and configure SaltStack
- 
+- Pull a Request Tracker Docker image, and instantiate a Request Tracker Docker container 
+- Install a python library that provides an easy programming interface for dealing with Request Tracker
+- Install SaltStack (master) 
+- Configure SaltStack
 
+```ubuntu1``` details: 
+``` 
+$ lsb_release -a
+```
 # Docker 
 
 Install Docker on the ubuntu host ```ubuntu1```
