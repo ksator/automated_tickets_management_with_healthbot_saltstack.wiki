@@ -13,4 +13,4 @@ Event driven automation using Healthbot and SaltStack
 
 # instructions
 
-clone this repository and visit the repository wiki pages
+clone the repository and visit the repository wiki pages
