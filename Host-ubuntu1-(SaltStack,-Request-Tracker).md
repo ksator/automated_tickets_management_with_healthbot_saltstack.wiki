@@ -456,14 +456,14 @@ Verify using The RT GUI. Access RT GUI with ```http://100.123.35.1:9081``` in a 
 # salt-run request_tracker.change_ticket_status_to_resolved ticket_id=2
 ```
 
-## SaltStack verification 
+## webhook notifications to SaltStack 
 
-To verify the salt master receives webhook notifications from Junos devices
+To verify the salt master receives webhook notifications from healthbot, run this command
 ```
 # tcpdump -i eth0 port 5001 -vv
 ```
 
-to watch the 0MQ event bus, run this command on the master 
+to watch the 0MQ event bus, run this command
 ```
 # salt-run state.event pretty=True
 ```
