@@ -445,7 +445,6 @@ So the keys are automatically accepted:
 ### Verify master <-> proxies communication
 
 On the master: 
-
 ```
 # salt 'vMX*' test.ping
 ```
