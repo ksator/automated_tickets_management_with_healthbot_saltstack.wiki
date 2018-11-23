@@ -73,12 +73,12 @@ $ docker --version
 Docker version 18.03.1-ce, build 9ee9f40
 ```
 
-### Request Tracker
+# Request Tracker
 
 Request Tracker (RT) is an open source issue tracking system.  
 There is a Request Tracker Docker image available https://hub.docker.com/r/netsandbox/request-tracker/  
 
-#### Pull a Request Tracker Docker image on the ubuntu host ```ubuntu1```
+## Pull a Request Tracker Docker image on the ubuntu host ```ubuntu1```
 
 Check if you already have it locally:   
 ```
@@ -96,7 +96,7 @@ REPOSITORY                   TAG                 IMAGE ID            CREATED    
 netsandbox/request-tracker   latest              b3843a7d4744        4 months ago        423MB
 ```
 
-#### Instanciate a Request Tracker container on the ubuntu host ```ubuntu1```
+## Instantiate a Request Tracker container on the ubuntu host ```ubuntu1```
 ```
 $ docker run -d --rm --name rt -p 9081:80 netsandbox/request-tracker
 ```
@@ -107,7 +107,7 @@ CONTAINER ID        IMAGE                        COMMAND                  CREATE
 0945209bfe14        netsandbox/request-tracker   "/usr/sbin/apache2 -…"   26 hours ago        Up 26 hours             0.0.0.0:9081->80/tcp                                  rt
 ```
 
-### Verify you can access to RT GUI
+## Verify you can access to RT GUI
 
 Access RT GUI with ```http://100.123.35.1:9081``` in a browser.  
 The default ```root``` user password is ```password```
@@ -135,7 +135,7 @@ Verify
 # pip list
 ```
 
-### Verify you can use ```rt``` Python library on the ubuntu host ```master1```
+## Verify you can use ```rt``` Python library on the ubuntu host ```master1```
 Python interactive session on the ubuntu host ```master1```: 
 ```
 # python
@@ -165,4 +165,4 @@ True
 >>> exit()
 ```
 
-### Using RT GUI, verify the ticket details you created previously with Python interactive session
+## Using RT GUI, verify the ticket details you created previously with Python interactive session
