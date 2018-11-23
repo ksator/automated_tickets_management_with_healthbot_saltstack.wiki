@@ -8,10 +8,6 @@ On the host ```ubuntu1```, we will:
 
 Here are the detailled instructions 
 
-# host details
-``` 
-$ lsb_release -a
-```
 # Docker 
 
 Install Docker
