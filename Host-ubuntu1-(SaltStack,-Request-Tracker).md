@@ -1,12 +1,12 @@
-Here are the instructions about the host ```ubuntu1```
-
-We will: 
+On the host ```ubuntu1```, we will: 
 - install Docker
 - Pull a Request Tracker Docker image
 - Instantiate a Request Tracker Docker container 
 - Install a python library that provides an easy programming interface for dealing with Request Tracker
 - Install SaltStack (master, minion, proxy) 
 - Configure SaltStack to manage tickets based on webhook notifications from Healthbot
+
+Here are the detailled instructions 
 
 # host details
 ``` 
