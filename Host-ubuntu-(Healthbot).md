@@ -25,11 +25,11 @@ $ pip install pyyaml
 
 
 [This python script](https://github.com/ksator/automated_tickets_management_with_healthbot_saltstack/blob/master/configure_healthbot.py) will configure Healthbot with:
-- Topics and rules using Openconfig to collect data from Junos
+- Rules using Openconfig to collect data from Junos
 - A playbook 
 - Webhook notifications to SaltStack (host ```ubuntu1```)   
 - The devices ```vMX1``` to ```vMX7```
-- A devices group configured with:
+- A device group configured with:
     - The devices ```vMX1``` to ```vMX7```
     - The webhook notifications to SaltStack
     - An instance of the playbook 
