@@ -88,12 +88,7 @@ There is a Request Tracker Docker image available https://hub.docker.com/r/netsa
 
 ## Pull a Request Tracker Docker image
 
-Check if you already have it locally:   
-```
-$ docker images
-```
-
-if not, pull the image:
+Pull the image:
 ```
 $ docker pull netsandbox/request-tracker
 ```
@@ -122,13 +117,7 @@ The default ```root``` user password is ```password```
 
 ## Install the ```rt``` python library 
 
-There are python libraries that provide an easy programming interface for dealing with RT:  
-- [rtapi](https://github.com/Rickerd0613/rtapi) 
-- [python-rtkit](https://github.com/z4r/python-rtkit)
-- [rt](https://github.com/CZ-NIC/python-rt) 
-
-Install the ```rt``` library 
-
+This python library provides an easy programming interface for dealing with RT
 ```
 $ sudo -s
 ```
@@ -263,7 +252,7 @@ $ sudo -s
 ```
 # sudo apt-get install salt-minion
 ```
-Verify if salt-minion was installed properly installation 
+Verify if salt-minion was installed properly
 ```
 # salt-minion --version
 salt-minion 2018.3.2 (Oxygen)
@@ -328,7 +317,8 @@ So the keys are automatically accepted:
 
 Pillars are variables.    
 They are defined in sls files, with a yaml data structure.  
-There is a ```top``` file. ```top.sls``` file map minions and proxies to sls (pillars) files.  
+There is a ```top``` file.  
+```top.sls``` file map minions and proxies to sls (pillars) files.  
 
 ### Pillars configuration
 
@@ -347,7 +337,7 @@ $ sudo -s
 # salt-run pillar.show_pillar
 ```
 
-## Proxies
+## SaltStack Proxy
 
 ### Install requirements for SaltStack Junos proxy
 
