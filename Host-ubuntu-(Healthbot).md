@@ -12,7 +12,7 @@ $ lsb_release -a
 Download and install Healthbot.  
 These instructions are not covered.   
 
-# configure Healthbot 
+# configure Healthbot with Python
 
 ## install the requirements
 
