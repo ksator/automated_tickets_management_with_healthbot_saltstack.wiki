@@ -1,7 +1,7 @@
 ## Building blocks 
 - Some Junos devices 
-- One Ubuntu VM (16.04) for healthbot (1.0)
-- One Ubuntu VM (16.04) for SaltStack and Request Tracker
+- One Ubuntu VM (16.04) with healthbot (1.0)
+- One Ubuntu VM (16.04) with SaltStack and Request Tracker
 
 ## IP addresses 
 Here are the management ip addresses I am using in my scripts.  
