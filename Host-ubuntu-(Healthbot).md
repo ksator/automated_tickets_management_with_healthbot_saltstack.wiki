@@ -2,18 +2,18 @@ On the host ```ubuntu``` we will install and configure Healthbot.
 
 Here are the instructions
 
-# host details
+# Host details
 ```
 $ lsb_release -a
 ```
 
-# install Healthbot
+# Install Healthbot
 
 Download and install Healthbot.  
 
-# configure Healthbot with Python
+# Configure Healthbot with Python
 
-## install the requirements
+## Install the requirements
 
 run these commands to install these python libraries
 ```
@@ -21,8 +21,7 @@ $ pip install requests
 $ pip install pyyaml
 ```
 
-## configure Healthbot 
-
+## Configure Healthbot 
 
 [This python script](https://github.com/ksator/automated_tickets_management_with_healthbot_saltstack/blob/master/configure_healthbot.py) will configure Healthbot with:
 - Rules using Openconfig to collect data from Junos
