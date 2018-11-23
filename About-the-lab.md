@@ -20,28 +20,29 @@ You can use less Junos devices if you want (you need at least 2 devices to test 
 | vMX6      | 100.123.1.5   |
 | vMX7      | 100.123.1.6   |
 
-## Ubuntu details
-
-```
-$ lsb_release -a
-```
-
 ## Junos details
 
 ### Junos version
 ```
-lab@dc-vmx-3> show version | match telemetry
+jcluser@vMX-1> show version | match openconfig
+JUNOS Openconfig [0.0.0.10-1]
 ```
 ```
-lab@dc-vmx-3> show version | match openconfig
+jcluser@vMX-1> show version | match telemetry
+JUNOS na telemetry [18.2R1.9-C1]
 ```
 
 ### Junos configuration
 ```
-lab@dc-vmx-3> show configuration system services extension-service | display set
+jcluser@vMX-1> show configuration system services extension-service | display set
+set system services extension-service request-response grpc clear-text port 32768
+set system services extension-service request-response grpc skip-authentication
+set system services extension-service notification allow-clients address 0.0.0.0/0
+
 ```
 ```
-lab@dc-vmx-3> show configuration system services netconf | display set
+jcluser@vMX-1> show configuration system services netconf | display set
+set system services netconf ssh
 ```
 
 ## Other components
