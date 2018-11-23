@@ -44,6 +44,6 @@ lab@dc-vmx-3> show configuration system services extension-service | display set
 lab@dc-vmx-3> show configuration system services netconf | display set
 ```
 
-## other componants
+## other components
 
-Read the wiki to get instruction to install and configure the other componants (docker, SaltStack, python libraries, heathbot ...) 
+Read the wiki to get instruction to install and configure the other components (docker, SaltStack, python libraries, healthbot ...) 
