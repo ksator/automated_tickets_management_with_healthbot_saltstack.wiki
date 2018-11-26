@@ -21,8 +21,9 @@ Use healthbot GUI to verify the devices state. The state of its peer should beco
 You should see a ticket for the faulty device.  
 Open the ticket, you should see these updates:  
     - show commands output attached 
-    - the message configured in healthbot for this rule)  
-    - each time the device health will change, the ticket will be updated.  
+    - the message configured in healthbot for this rule  
+
+Each time the device health will change, the ticket will be updated.  
 
 Tickets with a status ```open``` or ```new```: 
 
