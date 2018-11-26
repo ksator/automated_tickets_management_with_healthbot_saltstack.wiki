@@ -323,6 +323,7 @@ There is a ```top``` file.
 ### Pillars configuration
 
 Refer to the [master configuration file](https://github.com/ksator/automated_tickets_management_with_healthbot_saltstack/blob/master/master) to know the location for pillars.  
+
 create the directory ```/srv/pillar```
 ```
 # mkdir /srv/pillar
