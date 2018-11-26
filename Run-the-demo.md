@@ -24,6 +24,9 @@ Open the ticket, you should see these updates:
     - the message configured in healthbot for this rule)  
     - each time the device health will change, the ticket will be updated.  
 
-![rt1.png](https://github.com/ksator/automated_tickets_management_with_healthbot_saltstack/blob/master/resources/rt1.png)  
-![rt2.png](https://github.com/ksator/automated_tickets_management_with_healthbot_saltstack/blob/master/resources/rt2.png)  
+![tickets.png](https://github.com/ksator/automated_tickets_management_with_healthbot_saltstack/blob/master/resources/tickets.png)  
+
+![attachments.png](https://github.com/ksator/automated_tickets_management_with_healthbot_saltstack/blob/master/resources/attachments.png)  
+
+![history.png](https://github.com/ksator/automated_tickets_management_with_healthbot_saltstack/blob/master/resources/history.png)  
 
