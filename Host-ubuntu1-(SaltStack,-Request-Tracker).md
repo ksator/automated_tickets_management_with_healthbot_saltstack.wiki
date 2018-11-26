@@ -401,7 +401,7 @@ To see the SaltStack processes, run this command:
 ### Verify the keys 
 
 By default, you need to accept the minions/proxies public keys on the master.   
-We changed the [master configuration file](master) to auto accept the keys.  
+We changed the [master configuration file](https://github.com/ksator/automated_tickets_management_with_healthbot_saltstack/blob/master/master) to auto accept the keys.  
 So the keys are automatically accepted: 
 ```
 # salt-key -L
@@ -421,7 +421,7 @@ On the master:
 
 Salt runs a file server to deliver files to minions and proxies.  
 The file server has SaltStack state files.  
-The [master configuration file](master) indicates the location for the file servers.  
+The [master configuration file](https://github.com/ksator/automated_tickets_management_with_healthbot_saltstack/blob/master/master) indicates the location for the file servers.  
 
 ### SaltStack state files
 
