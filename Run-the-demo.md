@@ -26,7 +26,7 @@ Open the ticket, you should see these updates:
 
 ![tickets.png](https://github.com/ksator/automated_tickets_management_with_healthbot_saltstack/blob/master/resources/tickets.png)  
 
-![attachments.png](https://github.com/ksator/automated_tickets_management_with_healthbot_saltstack/blob/master/resources/attachments.png)  
-
 ![history.png](https://github.com/ksator/automated_tickets_management_with_healthbot_saltstack/blob/master/resources/history.png)  
+
+![attachments.png](https://github.com/ksator/automated_tickets_management_with_healthbot_saltstack/blob/master/resources/attachments.png)  
 
