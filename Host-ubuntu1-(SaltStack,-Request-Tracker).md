@@ -206,8 +206,10 @@ Show program's dependencies and version number
 
 ### Configure SaltStack master
 
-copy this [SaltStack master configuration file](master) in the file ```/etc/salt/master```
-
+copy this [SaltStack master configuration file](https://github.com/ksator/automated_tickets_management_with_healthbot_saltstack/blob/master/master) in the file ```/etc/salt/master```
+```
+# cp master /etc/salt/master
+```
 
 ### Restart the salt-master service
 
@@ -256,8 +258,10 @@ salt-minion 2018.3.2 (Oxygen)
 
 ### Configure SaltStack minion 
 
-On the minion, copy this [minion configuration file](minion) in the file ```/etc/salt/minion```
-
+On the minion, copy this [minion configuration file](https://github.com/ksator/automated_tickets_management_with_healthbot_saltstack/blob/master/minion) in the file ```/etc/salt/minion```
+```
+# cp minion /etc/salt/minion
+```
 ### Restart the salt-minion service
 
 Use this command to restart the salt-minion service
@@ -295,7 +299,7 @@ Or, to accept all pending keys:
 ```
 # salt-key -A -y
 ```
-We changed the [master configuration file](master) to auto accept the keys.  
+We changed the [master configuration file](https://github.com/ksator/automated_tickets_management_with_healthbot_saltstack/blob/master/master) to auto accept the keys.  
 So the keys are automatically accepted: 
 ```
 # salt-key -L
@@ -318,13 +322,16 @@ There is a ```top``` file.
 
 ### Pillars configuration
 
-Refer to the [master configuration file](master) to know the location for pillars.  
+Refer to the [master configuration file](https://github.com/ksator/automated_tickets_management_with_healthbot_saltstack/blob/master/master) to know the location for pillars.  
 create the directory ```/srv/pillar```
 ```
 # mkdir /srv/pillar
 ```
-copy [these files](pillars) to the directory ```/srv/pillar``` 
+copy [these files](https://github.com/ksator/automated_tickets_management_with_healthbot_saltstack/blob/master/pillars) to the directory ```/srv/pillar``` 
 
+```
+# cp pillars/* /srv/pillar/.
+```
 
 ### Pillars configuration verification
 
@@ -367,7 +374,7 @@ Device(100.123.1.1)
 ```
 ### Configure the SaltStack proxy 
 
-copy the [proxy configuration file](proxy) in the file ```/etc/salt/proxy```  
+copy the [proxy configuration file](https://github.com/ksator/automated_tickets_management_with_healthbot_saltstack/blob/master/proxy) in the file ```/etc/salt/proxy```  
 
 ### Start SaltStack proxies 
 
@@ -423,7 +430,7 @@ create the directory ```/srv/salt```
 ```
 # mkdir /srv/salt
 ```
-copy these [states files](states) in the directory ```/srv/salt```
+copy these [states files](https://github.com/ksator/automated_tickets_management_with_healthbot_saltstack/blob/master/states) in the directory ```/srv/salt```
 
 ## SaltStack reactor
 
@@ -445,6 +452,9 @@ create a ```/srv/reactor/``` directory
 # mkdir /srv/reactor/
 ```
 and copy [these sls reactor files](reactors) to the directory ```/srv/reactor/```
+```
+# cp reactors/* /srv/reactor/.
+```
 
 ## SaltStack Runners
 
@@ -457,6 +467,9 @@ create the directory ```/srv/runners/```
 # mkdir /srv/runners
 ```
 and add [the files](runners) to the directory ```/srv/runners/```
+```
+# cp runners/* /srv/runners/.
+```
 
 ### Test your runners 
 ```
