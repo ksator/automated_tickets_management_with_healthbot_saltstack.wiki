@@ -3,10 +3,10 @@ On the host ```ubuntu1```, we will:
 - Pull a Request Tracker Docker image
 - Instantiate a Request Tracker Docker container 
 - Install a python library that provides an easy programming interface for dealing with Request Tracker
-- Install SaltStack (master, minion, proxy) 
+- Install SaltStack 
 - Configure SaltStack to manage tickets based on webhook notifications from Healthbot
 
-Here are the detailled instructions 
+Here are the detailed instructions 
 
 # Docker 
 
@@ -162,6 +162,9 @@ Use RT GUI to verify the ticket details you created previously with Python inter
 
 # SaltStack
 
+We will install and configure SaltStack.  
+In this demo, all SaltStack components are running on the same ubuntu host. So, using a SaltStack minion is optional. We can run proxy as daemon on the master.   
+
 ## SaltStack master 
 
 ### install SaltStack master
@@ -236,7 +239,9 @@ To check the status, you can run these commands:
 # tail -f /var/log/salt/master
 ```
 
-## SaltStack minion  
+## SaltStack minion (optional)  
+
+In this demo, all SaltStack components are running on the same ubuntu host. So, using a SaltStack minion is optional. We can run proxy as daemon on the master.   
 
 ### Install SaltStack minion 
 
@@ -331,6 +336,9 @@ copy [these files](pillars) to the directory ```/srv/pillar```
 ```
 
 ## SaltStack Proxy
+
+In this demo, all SaltStack components are running on the same ubuntu host.  
+We will run proxy as daemon on the master.   
 
 ### Install requirements for SaltStack Junos proxy
 
