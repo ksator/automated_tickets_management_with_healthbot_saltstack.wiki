@@ -1,3 +1,7 @@
+run this command on the host ```ubuntu1``` 
+```
+$ sudo -s
+```
 To verify if SaltStack receives webhook notifications from Healthbot, run this command on the host ```ubuntu1```
 ```
 # tcpdump -i eth0 port 5001 -vv
