@@ -436,8 +436,10 @@ copy these [states files](https://github.com/ksator/automated_tickets_management
 
 ### map some events to reactor sls files
 
-To map some events to reactor sls files, on the master, copy the [reactor configuration file](reactor.conf) to ```/etc/salt/master.d/reactor.conf```  
-
+To map some events to reactor sls files, on the master, copy the [reactor configuration file](https://github.com/ksator/automated_tickets_management_with_healthbot_saltstack/blob/master/reactor.conf) to ```/etc/salt/master.d/reactor.conf```  
+```
+# cp reactor.conf /etc/salt/master.d/reactor.conf
+```
 Restart the salt master service:
 ```
 # service salt-master restart
@@ -451,7 +453,7 @@ create a ```/srv/reactor/``` directory
 ```
 # mkdir /srv/reactor/
 ```
-and copy [these sls reactor files](reactors) to the directory ```/srv/reactor/```
+and copy [these sls reactor files](https://github.com/ksator/automated_tickets_management_with_healthbot_saltstack/blob/master/reactors) to the directory ```/srv/reactor/```
 ```
 # cp reactors/* /srv/reactor/.
 ```
@@ -460,13 +462,13 @@ and copy [these sls reactor files](reactors) to the directory ```/srv/reactor/``
 
 ### configure the runners
 
-The runner directory is indicated in the [master configuration file](master)  
+The runner directory is indicated in the [master configuration file](https://github.com/ksator/automated_tickets_management_with_healthbot_saltstack/blob/master/master)  
 
 create the directory ```/srv/runners/```
 ```
 # mkdir /srv/runners
 ```
-and add [the files](runners) to the directory ```/srv/runners/```
+and add [the files](https://github.com/ksator/automated_tickets_management_with_healthbot_saltstack/blob/master/runners) to the directory ```/srv/runners/```
 ```
 # cp runners/* /srv/runners/.
 ```
