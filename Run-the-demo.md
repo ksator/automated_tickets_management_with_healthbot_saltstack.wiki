@@ -1,16 +1,25 @@
-run this command on the host ```ubuntu1``` 
+- Use the healthbot GUI to verify the devices health.  
+If the devices were correctly configured, all BGP sessions should be established, and the devices health should be ```Good``` (green color).      
+
+- run this command on the host ```ubuntu1``` 
 ```
 $ sudo -s
 ```
-To verify if SaltStack receives webhook notifications from Healthbot, run this command on the host ```ubuntu1```
+- To verify if SaltStack receives webhook notifications from Healthbot, run this command on the host ```ubuntu1```
 ```
 # tcpdump -i eth0 port 5001 -vv
 ```
-Salt provides a runner that displays events in real-time as they are received.  
+- Salt provides a runner that displays events in real-time as they are received.   
 Run this command on the host ```ubuntu1``` to watch the 0MQ event bus: 
 ```
 # salt-run state.event pretty=True
 ```
+- Change the device health (as example, connect to a vmx router and do a configuration change to break a BGP session).  
+Use healthbot GUI to verify the devices state. The state of its peer should become ```Risk``` (red color). 
 
-Verify the ticket details on the RT GUI
-
+- Verify the ticket details on the RT GUI.  
+You should see a ticket for the faulty device.  
+Open the ticket, you should see these updates:  
+    - show commands output attached 
+    - the message configured in healthbot for this rule)  
+    - each time the device health will change, the ticket will be updated.  
