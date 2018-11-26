@@ -24,9 +24,12 @@ Open the ticket, you should see these updates:
     - the message configured in healthbot for this rule)  
     - each time the device health will change, the ticket will be updated.  
 
+Tickets with a status ```open``` or ```new```
 ![tickets.png](https://github.com/ksator/automated_tickets_management_with_healthbot_saltstack/blob/master/resources/tickets.png)  
 
+Ticket history:  
 ![history.png](https://github.com/ksator/automated_tickets_management_with_healthbot_saltstack/blob/master/resources/history.png)  
 
+Attached files:  
 ![attachments.png](https://github.com/ksator/automated_tickets_management_with_healthbot_saltstack/blob/master/resources/attachments.png)  
 
