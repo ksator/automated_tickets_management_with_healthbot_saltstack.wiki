@@ -20,6 +20,11 @@ You can use less Junos devices if you want (you need at least 2 devices to test 
 | vMX6      | 100.123.1.5   |
 | vMX7      | 100.123.1.6   |
 
+## Topology
+
+![topology.png](https://github.com/ksator/automated_tickets_management_with_healthbot_saltstack/blob/master/resources/topology.png)  
+
+
 ## Junos details
 
 ### Junos version
