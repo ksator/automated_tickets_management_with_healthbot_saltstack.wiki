@@ -2,7 +2,14 @@
 ```
 $ sudo -s
 ```
-- Configure the network devices  
+- Configure the network devices with grpc service  
+The saltstack state file [extension_service.sls](states/extension_service.sls) uses the configuration file [extension_service.conf](states/extension_service.conf)  
+Run this command on the host ```ubuntu1``` to configure grpc on vMX devices 
+```
+# salt 'vMX*' state.apply extension_service
+```
+
+- Configure the network deviceswith BGP  
 The file [bgp.sls](states/bgp.sls) renders the template [bgp.conf](states/bgp.conf) using the vMX [pillars](pillars) and load the generated configuration to the vMX devices.  
 Run this command on the host ```ubuntu1``` to configure BGP on vMX devices 
 ```
