@@ -434,6 +434,9 @@ create the directory ```/srv/salt```
 ```
 copy these [states files](https://github.com/ksator/automated_tickets_management_with_healthbot_saltstack/blob/master/states) in the directory ```/srv/salt```
 
+```
+# cp states/* /srv/salt/.
+```
 ## SaltStack reactor
 
 ### map some events to reactor sls files
