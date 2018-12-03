@@ -9,23 +9,16 @@ Run this command on the host ```ubuntu1``` to configure grpc on vMX devices
 # salt 'vMX*' state.apply extension_service
 ```
 
-- Configure the network deviceswith BGP  
+- Configure the network devices with BGP  
 The file [bgp.sls](states/bgp.sls) renders the template [bgp.conf](states/bgp.conf) using the vMX [pillars](pillars) and load the generated configuration to the vMX devices.  
 Run this command on the host ```ubuntu1``` to configure BGP on vMX devices 
 ```
 # salt 'vMX*' state.apply bgp
 ```
-- Run these commands on the host ```ubuntu1``` to verify 
 ```
 # salt vMX1 junos.cli "show system commit"
-```
-```
 # salt vMX1 junos.cli "show configuration | compare rollback 1"
-```
-```
 # salt vMX1 junos.cli "show bgp neighbor"
-```
-```
 # salt vMX1 junos.cli 'show route protocol bgp'
 ```
 - Use the healthbot GUI to verify the devices health.  
