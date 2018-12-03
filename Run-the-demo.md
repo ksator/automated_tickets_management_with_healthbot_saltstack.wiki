@@ -21,6 +21,10 @@ Run this command on the host ```ubuntu1``` to configure BGP on vMX devices
 # salt vMX1 junos.cli "show bgp neighbor"
 # salt vMX1 junos.cli 'show route protocol bgp'
 ```
+To Display information about sensors, run this command on the host ```ubuntu1``` 
+```
+# salt vMX1 junos.cli "show agent sensors"
+```
 - Use the healthbot GUI to verify the devices health.  
 If the devices were correctly configured, all BGP sessions should be established, and the devices health should be ```Good``` (green color).      
 
