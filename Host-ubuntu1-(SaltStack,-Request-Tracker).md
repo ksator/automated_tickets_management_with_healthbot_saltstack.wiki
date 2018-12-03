@@ -241,9 +241,7 @@ To check the status, you can run these commands:
 # tail -f /var/log/salt/master
 ```
 
-## SaltStack minion (optional)  
-
-In this demo, all SaltStack components are running on the same ubuntu host. So, using a SaltStack minion is optional. We can run proxy as daemon on the master.   
+## SaltStack minion  
 
 ### Install SaltStack minion 
 
