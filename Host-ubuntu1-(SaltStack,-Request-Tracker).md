@@ -377,6 +377,9 @@ Device(100.123.1.1)
 
 copy the [proxy configuration file](https://github.com/ksator/automated_tickets_management_with_healthbot_saltstack/blob/master/proxy) in the file ```/etc/salt/proxy```  
 
+```
+# cp proxy /etc/salt/proxy
+```
 ### Start SaltStack proxies 
 
 You need one salt proxy process per device.
