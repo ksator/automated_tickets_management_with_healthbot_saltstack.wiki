@@ -17,6 +17,8 @@ Here's the Healthbot documentation https://techlibrary.juniper.net/documentation
 
 run these commands to install these python libraries
 ```
+$ sudo apt install python-minimal
+$ sudo apt install python-pip
 $ pip install requests
 $ pip install pyyaml
 ```
