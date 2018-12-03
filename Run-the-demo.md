@@ -1,10 +1,29 @@
-- Use the healthbot GUI to verify the devices health.  
-If the devices were correctly configured, all BGP sessions should be established, and the devices health should be ```Good``` (green color).      
-
 - run this command on the host ```ubuntu1``` 
 ```
 $ sudo -s
 ```
+- Configure the network devices  
+The file [bgp.sls](states/bgp.sls) renders the template [bgp.conf](states/bgp.conf) using the vMX [pillars](pillars) and load the generated configuration to the vMX devices.  
+Run this command on the host ```ubuntu1``` to configure BGP on vMX devices 
+```
+# salt 'vMX*' state.apply bgp
+```
+- Run these commands on the host ```ubuntu1``` to verify 
+```
+# salt vMX1 junos.cli "show system commit"
+```
+```
+# salt vMX1 junos.cli "show configuration | compare rollback 1"
+```
+```
+# salt vMX1 junos.cli "show bgp neighbor"
+```
+```
+# salt vMX1 junos.cli 'show route protocol bgp'
+```
+- Use the healthbot GUI to verify the devices health.  
+If the devices were correctly configured, all BGP sessions should be established, and the devices health should be ```Good``` (green color).      
+
 - To verify if SaltStack receives webhook notifications from Healthbot, run this command on the host ```ubuntu1```
 ```
 # tcpdump -i eth0 port 5001 -vv
