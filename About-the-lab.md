@@ -43,17 +43,17 @@ JUNOS na telemetry [18.2R1.9-C1]
 
 ### Junos configuration
 ```
+jcluser@vMX-1> show configuration system services netconf | display set
+set system services netconf ssh
+```
+Ths below configuration is required for Openconfig telemetry. This will be configured on all devices later on using SaltStack. 
+```
 jcluser@vMX-1> show configuration system services extension-service | display set
 set system services extension-service request-response grpc clear-text port 32768
 set system services extension-service request-response grpc skip-authentication
 set system services extension-service notification allow-clients address 0.0.0.0/0
 
 ```
-```
-jcluser@vMX-1> show configuration system services netconf | display set
-set system services netconf ssh
-```
-
 ## Other components
 
 Read the wiki to get instruction to install and configure the other components (Docker, SaltStack, python libraries, healthbot ...) 
