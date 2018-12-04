@@ -33,10 +33,10 @@ Verify
 ## Install the packages 
 
 ```
-# salt 'vMX*' junos.install_os 'salt://junos-openconfig-x86-32-0.0.0.10-1.tgz' dev_timeout=600 reboot=False
+# salt 'vMX*' junos.install_os 'salt://junos-openconfig-x86-32-0.0.0.10-1.tgz' dev_timeout=600 reboot=False no_copy=True
 ```
 ```
-# salt 'vMX*' junos.install_os 'salt://network-agent-x86-32-18.2R1-S3.2-C1.tgz' dev_timeout=600 reboot=False
+# salt 'vMX*' junos.install_os 'salt://network-agent-x86-32-18.2R1-S3.2-C1.tgz' dev_timeout=600 reboot=False no_copy=True
 ```
 
 # Junos devices configuration
