@@ -41,7 +41,7 @@ Verify
 
 # Junos devices configuration
 
-- run this command on the host ```ubuntu1``` 
+run this command on the host ```ubuntu1``` 
 ```
 $ sudo -s
 ```
