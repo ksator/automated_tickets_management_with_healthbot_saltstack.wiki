@@ -1,6 +1,11 @@
 # Junos devices packages
 
-This demo requires the packages Junos packages ```openconfig``` and ```network agent telemetry``` 
+This demo requires the packages Junos packages ```openconfig``` and ```network agent``` 
+
+Starting with Junos OS Release 18.3R1, the Junos OS image includes the ```OpenConfig``` package; therefore, you do not need to install ```OpenConfig``` separately on your device.  
+Starting with Junos OS Release 18.3R1, the Junos OS image includes the ```Network Agent```, therefore, you do not need to install the ```network agent``` separately on your device.  
+
+This Openconfig telemetry setup is using an older Junos release, so it is required to install these packages.  
 
 ## download the packages
 
