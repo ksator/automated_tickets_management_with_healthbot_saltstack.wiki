@@ -21,7 +21,7 @@ Run this command on the host ```ubuntu1``` to configure BGP on vMX devices
 # salt vMX1 junos.cli "show bgp neighbor"
 # salt vMX1 junos.cli 'show route protocol bgp'
 ```
-To Display information about sensors, run this command on the host ```ubuntu1``` 
+- To Display information about sensors, run this command on the host ```ubuntu1``` 
 ```
 # salt vMX1 junos.cli "show agent sensors"
 ```
