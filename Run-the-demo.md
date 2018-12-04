@@ -3,14 +3,14 @@
 $ sudo -s
 ```
 - Configure the network devices with grpc service  
-The saltstack state file [extension_service.sls](states/extension_service.sls) uses the configuration file [extension_service.conf](states/extension_service.conf)  
+The saltstack state file [extension_service.sls](https://github.com/ksator/automated_tickets_management_with_healthbot_saltstack/blob/master/states/extension_service.sls) uses the configuration file [extension_service.conf](https://github.com/ksator/automated_tickets_management_with_healthbot_saltstack/blob/master/states/extension_service.conf)  
 Run this command on the host ```ubuntu1``` to configure grpc on vMX devices 
 ```
 # salt 'vMX*' state.apply extension_service
 ```
 
 - Configure the network devices with BGP  
-The file [bgp.sls](states/bgp.sls) renders the template [bgp.conf](states/bgp.conf) using the vMX [pillars](pillars) and load the generated configuration to the vMX devices.  
+The file [bgp.sls](https://github.com/ksator/automated_tickets_management_with_healthbot_saltstack/blob/master/states/bgp.sls) renders the template [bgp.conf](https://github.com/ksator/automated_tickets_management_with_healthbot_saltstack/blob/master/states/bgp.conf) using the vMX [pillars](https://github.com/ksator/automated_tickets_management_with_healthbot_saltstack/blob/master/pillars) and load the generated configuration to the vMX devices.  
 Run this command on the host ```ubuntu1``` to configure BGP on vMX devices 
 ```
 # salt 'vMX*' state.apply bgp
