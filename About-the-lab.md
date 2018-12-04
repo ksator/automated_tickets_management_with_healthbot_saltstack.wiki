@@ -32,6 +32,8 @@ You can use less Junos devices if you want (you need at least 2 devices to test 
 ## Junos details
 
 ### Junos version
+
+This demo requires the packages Junos packages ```openconfig``` and ```network agent```  
 ```
 jcluser@vMX1> show version | match openconfig
 JUNOS Openconfig [0.0.0.10-1]
