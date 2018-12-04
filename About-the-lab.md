@@ -34,6 +34,7 @@ You can use less Junos devices if you want (you need at least 2 devices to test 
 ### Junos version
 
 This demo requires the packages Junos packages ```openconfig``` and ```network agent```  
+
 ```
 jcluser@vMX1> show version | match openconfig
 JUNOS Openconfig [0.0.0.10-1]
@@ -42,6 +43,13 @@ JUNOS Openconfig [0.0.0.10-1]
 jcluser@vMX1> show version | match telemetry
 JUNOS na telemetry [18.2R1.9-C1]
 ```
+
+Starting with Junos OS Release 18.3R1: 
+- the Junos OS image includes the ```OpenConfig``` package; therefore, you do not need anymore to install ```OpenConfig``` separately on your device.  
+- the Junos OS image includes the ```Network Agent```, therefore, you do not need anymore to install the ```network agent``` separately on your device.  
+
+This Openconfig telemetry setup is using an older Junos release, so it is required to install these packages.  
+We will install them on Junos devices later on using SaltStack. 
 
 ### Junos configuration
 ```
