@@ -4,9 +4,9 @@ This demo requires the packages Junos packages ```openconfig``` and ```network a
 
 ## download the packages
 
-download them from juniper website 
+download them from juniper website and copy them on the host ```ubuntu1``` in the directory ```/home/jcluser/```
 
-## load the packages  to Junos devices
+## load the packages to Junos devices
 
 run these commands on the host ```ubuntu1``` 
 ```
@@ -18,6 +18,7 @@ $ sudo -s
 ```
 # salt 'vMX*' junos.file_copy /home/jcluser/junos-openconfig-x86-32-0.0.0.10-1.tgz  junos-openconfig-x86-32-0.0.0.10-1.tgz
 ```
+## Install the packages 
 
 # Junos devices configuration
 
