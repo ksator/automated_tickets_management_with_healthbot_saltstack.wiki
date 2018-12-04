@@ -1,8 +1,31 @@
+# Junos devices packages
+
+This demo requires the packages Junos packages ```openconfig``` and ```network agent telemetry``` 
+
+## download the packages
+
+download them from juniper website 
+
+## load the packages  to Junos devices
+
+run these commands on the host ```ubuntu1``` 
+```
+$ sudo -s
+```
+```
+# salt 'vMX*' junos.file_copy /home/jcluser/network-agent-x86-32-18.2R1-S3.2-C1.tgz network-agent-x86-32-18.2R1-S3.2-C1.tgz
+```
+```
+# salt 'vMX*' junos.file_copy /home/jcluser/junos-openconfig-x86-32-0.0.0.10-1.tgz  junos-openconfig-x86-32-0.0.0.10-1.tgz
+```
+
+# Junos devices configuration
+
 - run this command on the host ```ubuntu1``` 
 ```
 $ sudo -s
 ```
-- Configure the network devices with grpc service  
+Configure the network devices with grpc service  
 The saltstack state file [extension_service.sls](https://github.com/ksator/automated_tickets_management_with_healthbot_saltstack/blob/master/states/extension_service.sls) uses the configuration file [extension_service.conf](https://github.com/ksator/automated_tickets_management_with_healthbot_saltstack/blob/master/states/extension_service.conf)  
 Run this command on the host ```ubuntu1``` to configure grpc on vMX devices 
 ```
@@ -12,7 +35,7 @@ Run this command on the host ```ubuntu1``` to configure grpc on vMX devices
 # salt vMX1 junos.cli "show system commit"
 # salt vMX1 junos.cli "show configuration | compare rollback 1"
 ```
-- Configure the network devices with BGP  
+Configure the network devices with BGP  
 The file [bgp.sls](https://github.com/ksator/automated_tickets_management_with_healthbot_saltstack/blob/master/states/bgp.sls) renders the template [bgp.conf](https://github.com/ksator/automated_tickets_management_with_healthbot_saltstack/blob/master/states/bgp.conf) using the vMX [pillars](https://github.com/ksator/automated_tickets_management_with_healthbot_saltstack/blob/master/pillars) and load the generated configuration to the vMX devices.  
 Run this command on the host ```ubuntu1``` to configure BGP on vMX devices 
 ```
