@@ -33,11 +33,11 @@ You can use less Junos devices if you want (you need at least 2 devices to test 
 
 ### Junos version
 ```
-jcluser@vMX-1> show version | match openconfig
+jcluser@vMX1> show version | match openconfig
 JUNOS Openconfig [0.0.0.10-1]
 ```
 ```
-jcluser@vMX-1> show version | match telemetry
+jcluser@vMX1> show version | match telemetry
 JUNOS na telemetry [18.2R1.9-C1]
 ```
 
