@@ -1,3 +1,8 @@
+- run this command on the host ```ubuntu1``` 
+```
+$ sudo -s
+```
+
 - To Display information about sensors, run this command on the host ```ubuntu1``` 
 ```
 # salt vMX1 junos.cli "show agent sensors"
